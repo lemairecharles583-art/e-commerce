@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GadgetSphere</title>
+    <link rel="stylesheet" href="styl.css">
+    <script src="script.js"></script>
+    
+</head>
+<body>
+      <!-- HERO NAVIGATION BAR -->
+  <header class="hero-nav">
+    <div class="logo">
+      <i class="fas fa-mobile-alt"></i>
+      <span>GadgetSphere</span>
+    </div>
+
+    <nav class="nav-links">
+      <a href="#home"><i class="fas fa-house"></i> Home</a>
+      <a href="#services"><i class="fas fa-cogs"></i> Services</a>
+      <a href="#contact"><i class="fas fa-envelope"></i> Contact</a>
+      <a href="#products"><i class="fas fa-box"></i> Products</a>
+    </nav>
+
+    <div class="contact-mini">
+      <div class="email">
+        <i class="fas fa-at"></i>
+        <a href="mailto:hello@gadgetsphere.com">hello@gadgetsphere.com</a>
+      </div>
+      <div class="cart-badge" id="cartBadge" title="View cart">
+        <i class="fas fa-shopping-cart"></i>
+        <span>Cart</span>
+        <span class="count" id="cartCount">0</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="container" id="home">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Premium <span>phone & laptop</span><br> gadgets in Nigeria.</h1>
+        <p>Chargers, pouches, cords, adapters, laptops and accessories — genuine stock, fast delivery across Nigeria. Free shipping on orders over ₦50,000.</p>
+        <button class="cta-btn" onclick="document.getElementById('products').scrollIntoView({behavior: 'smooth'})">
+          <i class="fas fa-arrow-down"></i> Shop all gadgets
+        </button>
+      </div>
+      <div class="hero-visual">
+        <i class="fas fa-mobile-screen-button"></i>
+        <i class="fas fa-laptop"></i>
+      </div>
+    </section>
+
+    <!-- PRODUCTS (API LOADED) -->
+    <section id="products">
+      <h2 class="section-title"><i class="fas fa-star"></i> Available products</h2>
+      <p class="section-sub">Browse our full catalogue — chargers, pouches, cords, adapters, laptops &amp; more. All prices in Naira.</p>
+
+      <!-- Filter buttons -->
+      <div class="filter-bar" id="filterBar">
+        <button class="filter-btn active" data-filter="all"><i class="fas fa-th"></i> All</button>
+        <button class="filter-btn" data-filter="Charger"><i class="fas fa-bolt"></i> Chargers</button>
+        <button class="filter-btn" data-filter="Pouch"><i class="fas fa-bag-shopping"></i> Pouches</button>
+        <button class="filter-btn" data-filter="Cord"><i class="fas fa-link"></i> Cords</button>
+        <button class="filter-btn" data-filter="Adapter"><i class="fas fa-plug"></i> Adapters</button>
+        <button class="filter-btn" data-filter="Laptop"><i class="fas fa-laptop"></i> Laptops</button>
+        <button class="filter-btn" data-filter="Accessory"><i class="fas fa-headphones"></i> Accessories</button>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+        <div class="loading-spinner"><i class="fas fa-spinner"></i> Loading products from API...</div>
+      </div>
+    </section>
+
+    <!-- SERVICES & CONTACT INFO -->
+    <div class="services-contact" id="services">
+      <!-- SERVICES -->
+      <div class="info-card">
+        <h2><i class="fas fa-tools"></i> Our services</h2>
+        <ul class="service-list">
+          <li><i class="fas fa-check-circle"></i> Free & fast delivery (orders over ₦50,000)</li>
+          <li><i class="fas fa-check-circle"></i> Nationwide delivery across all 36 states</li>
+          <li><i class="fas fa-check-circle"></i> 30‑day money‑back guarantee</li>
+          <li><i class="fas fa-check-circle"></i> 1‑year warranty on all gadgets</li>
+          <li><i class="fas fa-check-circle"></i> 24/7 technical support</li>
+          <li><i class="fas fa-check-circle"></i> Trade‑in & recycling program</li>
+          <li><i class="fas fa-check-circle"></i> Express checkout & secure payments</li>
+        </ul>
+      </div>
+
+      <!-- CONTACT INFO -->
+      <div class="info-card" id="contact">
+        <h2><i class="fas fa-address-card"></i> Contact info</h2>
+        <div class="contact-details">
+          <p>
+            <i class="fas fa-envelope"></i>
+            <span class="email-highlight">
+              <a href="mailto:support@gadgetsphere.com">support@gadgetsphere.com</a>
+            </span>
+          </p>
+          <p>
+            <i class="fas fa-phone-alt"></i>
+            <a href="tel:+2348012345678">+234 801 234 5678</a>
+          </p>
+          <p>
+            <i class="fab fa-whatsapp"></i>
+            <a href="https://wa.me/2348012345678">+234 801 234 5678 (WhatsApp)</a>
+          </p>
+          <p>
+            <i class="fas fa-map-pin"></i>
+            12 Adeola Odeku Street, Victoria Island, Lagos
+          </p>
+          <p>
+            <i class="fas fa-clock"></i>
+            Mon–Fri, 9:00 – 18:00 WAT
+          </p>
+          <p>
+            <i class="fas fa-comment-dots"></i>
+            Live chat · 24/7 (AI assistant)
+          </p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast" id="toast">
+    <i class="fas fa-check-circle"></i>
+    <span id="toastMessage">Added to cart!</span>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2025 GadgetSphere — phone & laptop gadgets. All rights reserved.</p>
+  </footer>
+  
+</body>
+</html>
